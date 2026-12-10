@@ -9,6 +9,7 @@ ESTUDO_TEORICO_HTML = ConteudoService.carregar_markdown("estudo_teorico.md")
 DEFINICAO_BASE_DADOS_HTML = ConteudoService.carregar_markdown("def_dados.md")
 ANALISE_DADOS_HTML = ConteudoService.carregar_markdown("analise_dados.md")
 DEFINICAO_BASE_DADOS_VACINAS_HTML = ConteudoService.carregar_markdown("def_dados_vacinas.md")
+SOBRE_PROJETO_HTML = ConteudoService.carregar_markdown("sobre.md")
 
 
 OPCOES = {
@@ -37,6 +38,12 @@ OPCOES = {
         "texto": DEFINICAO_BASE_DADOS_VACINAS_HTML,
         "html": True,
     },
+    6: {
+            "titulo": "Sobre o Projeto",
+            "subtitulo": "Febre Amarela",
+            "texto": SOBRE_PROJETO_HTML,
+            "html": True,
+        },
 }
 
 
