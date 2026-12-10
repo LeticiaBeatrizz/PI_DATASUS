@@ -25,6 +25,10 @@ instance/
 # Streamlit
 .streamlit/
 
+# Banco SQLite gerado a partir dos JSONs (python -m scripts.importar_json)
+data/*.db
+data/*.db.tmp
+
 # Logs
 *.log
 
