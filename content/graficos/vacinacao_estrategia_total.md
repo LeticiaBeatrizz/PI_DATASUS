@@ -1,0 +1,3 @@
+Aqui, o gráfico mostra a quantidade total de doses da vacina distribuídas entre as diferentes estratégias de vacinação registradas na base de dados do DATASUS, considerando o recorte temporal em que os dados foram analisados. As barras horizontais permitem comparar os valores de cada estratégia existente.
+
+A predominância da estratégia de rotina, expressando 97% das doses totais, pode relacionar-se com a continuidade das ações regulares de imunização nos serviços de saúde nacionais. Sendo assim, as demais estratégias, como campanhas, bloqueios e intensificações, atendem a necessidades mais específicas, podendo variar conforme o cenário epidemiológico e circunstâncias específicas.

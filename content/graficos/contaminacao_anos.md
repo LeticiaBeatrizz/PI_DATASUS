@@ -1,0 +1,7 @@
+Este painel cruza, ano a ano, a quantidade de casos humanos de febre amarela com a de epizootias registradas em primatas não humanos (PNH), utilizando os campos `ANO_IS` e `ANO_OCOR` das duas tabelas. As barras representam o total de ocorrências de cada categoria em cada ano, enquanto a linha sobreposta apresenta a evolução dos óbitos humanos (`OBITO` = "SIM"). Para finalizar, seletor de ano destaca a barra e o ponto correspondentes ao período selecionado, deixando os demais anos com opacidade reduzida para facilitar a comparação.
+
+Dessa forma, é possível observar a relação entre a ocorrência de epizootias em PNH e o surgimento de casos humanos, uma vez que os primatas não humanos participam do ciclo silvestre¹ da doença e podem indicar a circulação do vírus em uma região específica. Assim, anos com aumento de epizootias podem estar relacionados a uma maior circulação do vírus no ambiente, embora não quer dizer que, obrigatoriamente, haverá um aumento proporcional de casos humanos, visto que a transmissão depende também da exposição da população ao ciclo silvestre e de fatores de prevenção e vigilância.
+
+---
+
+¹ Ciclo silvestre: forma de transmissão da febre amarela que ocorre principalmente em ambientes de mata, envolvendo mosquitos dos gêneros Haemagogus e Sabethes e primatas não humanos, que atuam como hospedeiros e amplificadores do vírus. O ser humano participa desse ciclo de forma acidental ao entrar em áreas de mata. (SECRETARIA DA SAÚDE DO PARANÁ, 2026).
