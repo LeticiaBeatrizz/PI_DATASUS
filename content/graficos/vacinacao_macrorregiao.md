@@ -1,5 +1,0 @@
-Esta representação gráfica exibe a quantidade total de doses administradas da vacina contra a Febre Amarela aplicadas nas cinco macrorregiões brasileiras (Norte, Nordeste, Centro-Oeste, Sudeste e Sul), considerando a soma dos registros do recorte temporal estabelecido. Os filtros de sexo, grupo de atendimento e estratégia de vacinação permitem explorar a distribuição das doses conforme diferentes características dos registros, podendo analisar comportamentos de determinados grupos ou sexos dados os filtros selecionados.
-
-As diferenças regionais podem estar relacionadas à concentração populacional, à circulação do vírus em áreas silvestres, à proximidade de regiões de risco e à intensidade das campanhas de vacinação. Dessa forma, uma maior quantidade de doses em determinada região pode refletir tanto o tamanho de sua população quanto a necessidade de intensificação das ações de imunização, não significando necessariamente maior ocorrência de casos da doença.
-
-**Observação:** O total apresentado representa doses aplicadas, e não o número de pessoas vacinadas ou de casos de febre amarela. Ou seja, uma pessoa pode ter sido vacinada mais de uma vez.
