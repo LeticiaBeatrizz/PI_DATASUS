@@ -12,7 +12,7 @@ Somos **Eli Ramalho de Araújo** e **Letícia Beatriz Freire de Sousa**, alunas 
     <figcaption><strong>Letícia Beatriz Freire de Sousa</strong><span>Aluna</span></figcaption>
   </figure>
   <figure class="equipe-membro">
-    <img src="/static/img/luiz.png" alt="Foto de Luiz Paulo de Souza Medeiros" loading="lazy">
+    <img src="/static/img/luiz.jpg" alt="Foto de Luiz Paulo de Souza Medeiros" loading="lazy">
     <figcaption><strong>Luiz Paulo de Souza Medeiros</strong><span>Orientador</span></figcaption>
   </figure>
 </div>
