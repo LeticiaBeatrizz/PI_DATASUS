@@ -25,7 +25,7 @@ def _montar_graficos_vacinas():
             "texto_html": ConteudoService.carregar_markdown(bloco["texto"]),
             "paineis": [
                 {**painel,
-                 "url": f"http://localhost:{Config.PORTAS_STREAMLIT_VACINAS[painel['chave']]}"}
+                 "url": f"{Config.STREAMLIT_BASE_URL}:{Config.PORTAS_STREAMLIT_VACINAS[painel['chave']]}"}
                 for painel in bloco["paineis"]
             ],
         }
@@ -96,8 +96,8 @@ def opcao(num):
     graficos_streamlit = None
     if dados.get("graficos_streamlit"):
         graficos_streamlit = {
-            "url_anos": f"http://localhost:{Config.PORTA_STREAMLIT_ANOS}",
-            "url_estado": f"http://localhost:{Config.PORTA_STREAMLIT_ESTADO}",
+            "url_anos": f"{Config.STREAMLIT_BASE_URL}:{Config.PORTA_STREAMLIT_ANOS}",
+            "url_estado": f"{Config.STREAMLIT_BASE_URL}:{Config.PORTA_STREAMLIT_ESTADO}",
             "texto_anos": TEXTO_GRAFICO_ANOS_HTML,
             "texto_estado": TEXTO_GRAFICO_ESTADO_HTML,
         }
