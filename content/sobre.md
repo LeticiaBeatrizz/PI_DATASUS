@@ -1,24 +1,43 @@
-Somos **Eli Ramalho de Araújo** e **Letícia Beatriz Freire de Sousa**, alunas do curso Médio Técnico em Informática do IFRN *Câmpus* Ceará-Mirim, e esta interface é o nosso Projeto Integrador (PI) e projeto final da disciplina de Programação para Internet (PPI). Nesta sessão, vamos contar um pouco como nasceu o nosso projeto, as nossas motivações e um pouco da trajetória até a finalização do nosso trabalho, fruto de vários meses de esforço e dedicação.
+Somos **Eli Ramalho de Araújo** e **Letícia Beatriz Freire de Sousa**, alunas do curso Técnico Integrado em Informática do IFRN *Câmpus* Ceará-Mirim, e esta página é o nosso Projeto Integrador (PI) e projeto final da disciplina de Programação para Internet (PPI). Nesta sessão, vamos contar um pouco como nasceu o nosso projeto, as nossas motivações e um pouco da trajetória até a finalização do nosso trabalho, fruto de vários meses de esforço e dedicação.
+
+## Equipe
+
+<div class="equipe">
+  <figure class="equipe-membro">
+    <img src="/static/img/eli.png" alt="Foto de Eli Ramalho de Araújo" loading="lazy">
+    <figcaption><strong>Eli Ramalho de Araújo</strong><span>Aluna</span></figcaption>
+  </figure>
+  <figure class="equipe-membro">
+    <img src="/static/img/leticia.png" alt="Foto de Letícia Beatriz Freire de Sousa" loading="lazy">
+    <figcaption><strong>Letícia Beatriz Freire de Sousa</strong><span>Aluna</span></figcaption>
+  </figure>
+  <figure class="equipe-membro">
+    <img src="/static/img/luiz.png" alt="Foto de Luiz Paulo de Souza Medeiros" loading="lazy">
+    <figcaption><strong>Luiz Paulo de Souza Medeiros</strong><span>Orientador</span></figcaption>
+  </figure>
+</div>
 
 ## O que é o Projeto Integrador?
 
-O Projeto Integrador 
+O Projeto Integrador é uma atividade, realizada durante o curso, que busca unir os conhecimentos que foram ensinados em diferentes disciplinas ministradas em um único projeto ou pesquisa acadêmica. Nesse sentido, através da execução do PI, os alunos podem vir a experimentar a chance de desenvolver projetos que busquem solucionar ou otimizar problemas cotidianos, possibilitando aplicar os conhecimentos através de soluções criativas e originais. 
+
+Trazendo para o nosso contexto, o projeto realizado por nós representa uma oportunidade de explorar a esfera da informática para além do conteúdo aprendido em sala de aula, visto que, além das tecnologias de programação, também podemos abordar tópicos da área da saúde e relacioná-los com pesquisa científica. Dessa forma, o PI permite que apliquemos os conhecimentos adquiridos ao longo do curso em uma pesquisa interdisciplinar, unificando tecnologia e saúde para transformar informações técnicas e científicas em conhecimento acessível para o público geral, corroborando para a compreensão de uma questão social importante.
 
 
 ## Por que escolher a Febre Amarela?
 
-A Febre Amarela é uma doença transmitida por mosquitos, e existe muita informação pública sobre ela, visto que, no Brasil, há uma grande área de florestas tropicais que apresentam condições ideais para a reprodução desses vetores, possibilitando maior pesquisa sobre a temática. O problema é que esses dados ficam guardados em arquivos muito grandes e pouco difundidos para a população, sendo feitos principalmente para quem trabalha com pesquisa, não para quem só quer entender o que está acontecendo. Dessa forma, descobrir quantos casos houveram, em quais estados e como anda a vacinação pode ser difícil para as demais pessoas. 
+A Febre Amarela é uma doença transmitida por mosquitos, com informações sobre a doença disponibilizadas de diversas maneiras, visto que, no Brasil, há uma grande área de florestas tropicais que apresentam condições ideais para a reprodução desses vetores, possibilitando maior pesquisa sobre a temática. A problemática é que esses dados ficam guardados em arquivos muito extensos e pouco difundidos para a população, sendo disponibilizados principalmente para quem trabalha com pesquisa e não para quem só quer apenas acompanhar o que está acontecendo. Dessa forma, descobrir quantos casos houveram, em quais estados e como a vacinação está distribuída pode ser difícil para as demais pessoas. 
 
-Assim, surgiu nossa ideia: pegar esses dados brutos, disponibilizados pelo Portal de Dados Abertos do SUS (DATASUS), e organizá-los de maneira que a visualização fique mais fácil e entendível, contando com explicações simples e gráficos interativos. Ademais, é importante ressaltar que a intenção não é substituir os portais oficiais para consulta, e sim democratizar esse acesso para qualquer tipo de pessoa, independente de sua formação acadêmica.
+Assim, surgiu ideia do projeto: reunir esses dados brutos, disponibilizados pelo Portal de Dados Abertos do SUS (DATASUS), e organizá-los de maneira que a visualização fique mais fácil e intuitiva, contando com explicações simples e gráficos interativos. Ademais, é importante ressaltar que a intenção não é substituir os portais oficiais para consulta, e sim democratizar esse acesso para qualquer tipo de pessoa, independente de sua formação acadêmica.
 
 
 ## Como tudo começou
 
-Em 2025, o nosso atual orientador, o professor e diretor-geral do *campus* **Luiz Paulo de Souza Medeiros**, apresentou para Eli a oportunidade de realizar uma pesquisa que em uma área com a qual ela se identificasse, contendo programação, para utilizar como PI do curso. Posteriormente, após o convite ser aceito, Letícia foi convidada por Eli para também fazer parte dessa pesquisa. Dessa forma, a equipe se tornou completa e permaneceu a mesma até o fim da realização do projeto.
+Em 2025, o nosso atual orientador, o professor e diretor-geral do *campus*, **Luiz Paulo de Souza Medeiros**, apresentou a Eli a oportunidade de desenvolver uma pesquisa que envolvesse programação e pudesse ser utilizada como Projeto Integrador do curso. Após aceitar o convite, Eli convidou Letícia para também integrar a equipe. Dessa forma, o grupo foi formado e permaneceu com a mesma composição até o encerramento do projeto.
 
-Com a equipe definida, o nosso orientador, Luiz, nos apresentou o DATASUS, um portal que dispõe de dados sobre vários temas da saúde no território nacional. Diante disso, existiam milhares de possibilidades e de temas para serem seguidos, e nisso, o escolhido foi Febre Amarela. 
+Com a equipe definida, o orientador nos apresentou o DATASUS, um portal que disponibiliza dados sobre diversos temas relacionados à saúde no território nacional. Diante da variedade de possibilidades de pesquisa, escolhemos a Febre Amarela como objeto de estudo, principalmente por influência de Letícia e de seu interesse pela temática escolhida, por ser mais 'inusitada' ao envolver contaminação em primatas não-humanos e abrigar inúmeros subtemas.
 
-Nesse sentido, um dos principais motivadores que fizeram a pesquisa girar entorno da área da saúde foi o fato de que, ao convidar Eli para participar do projeto, Luiz Paulo gostaria que a temática fosse de escolha dela e que se relacionasse com seus interesses pessoais e objetivos acadêmicos, como a faculdade de Farmácia que pretendia cursar.
+A escolha pela área da saúde também esteve relacionada aos objetivos acadêmicos de Eli, que pretendia cursar Farmácia. Assim, a pesquisa representou uma oportunidade de aproximá-la de um campo pelo qual já possuía interesse, permitindo explorar a relação entre tecnologia, análise de dados e saúde pública.
 
 
 ## Os principais desafios
