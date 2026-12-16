@@ -11,6 +11,7 @@ DEFINICAO_BASE_DADOS_HTML = ConteudoService.carregar_markdown("def_dados.md")
 ANALISE_DADOS_HTML = ConteudoService.carregar_markdown("analise_dados.md")
 DEFINICAO_BASE_DADOS_VACINAS_HTML = ConteudoService.carregar_markdown("def_dados_vacinas.md")
 ANALISE_DADOS_VACINAS_HTML = ConteudoService.carregar_markdown("analise_dados_vacinas.md")
+SOBRE_HTML = ConteudoService.carregar_markdown("sobre.md")
 
 APRESENTACAO_HTML = ConteudoService.carregar_markdown("index_apresentacao.md")
 TEXTO_GRAFICO_ANOS_HTML = ConteudoService.carregar_markdown("graficos/contaminacao_anos.md")
@@ -68,6 +69,12 @@ OPCOES = {
         "graficos_vacinas": True,
         "html": True,
     },
+    7: {
+        "titulo": "Sobre",
+        "subtitulo": "Febre Amarela",
+        "texto": SOBRE_HTML,
+        "html": True,
+    }
 }
 
 
