@@ -11,12 +11,6 @@ Aplicação web desenvolvida em Python com Flask e Streamlit que apresenta o est
 - Streamlit, Altair, Plotly, SQLAlchemy e pandas (painéis interativos, embutidos via `<iframe>`);
 - HTML e CSS.
 
-## Descompactação de arquivos
-
-1. Descompacte a pasta "vacinacao" (PI_DATASUS/data/vacinacao);
-2. Mova os arquivos da pasta descompactada para "data";
-3. Exclua a pasta compactada e a pasta gerada a partir da descompactação.
-
 ## Instalação
 
 Crie o ambiente virtual (rode apenas uma vez, dentro da pasta do projeto):
