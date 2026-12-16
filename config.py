@@ -1,10 +1,19 @@
 import os
 
+from dotenv import load_dotenv
+
+BASE_DIR_ENV = os.path.dirname(os.path.abspath(__file__))
+load_dotenv(os.path.join(BASE_DIR_ENV, ".env"))
+
 
 class Config:
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
     CONTENT_DIR = os.path.join(BASE_DIR, "content")
     STREAMLIT_APPS_DIR = os.path.join(BASE_DIR, "streamlit_apps")
+
+    # Endereço (sem porta) pelo qual o NAVEGADOR do visitante acessa os painéis
+    # Streamlit. Local: http://localhost. No servidor: http://IP_OU_DOMINIO
+    STREAMLIT_BASE_URL = os.getenv("STREAMLIT_BASE_URL", "http://localhost").rstrip("/")
 
     # Portas onde os apps Streamlit ficam disponíveis. São embutidos na página
     # de "Análise de Dados" via <iframe> (ver templates/shared/graficos_streamlit.html).
