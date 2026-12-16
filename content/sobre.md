@@ -1,4 +1,4 @@
-Somos **Eli Ramalho de Araújo** e **Letícia Beatriz Freire de Sousa**, alunas do curso Técnico Integrado em Informática do IFRN *Câmpus* Ceará-Mirim, e esta página é o nosso Projeto Integrador (PI) e projeto final da disciplina de Programação para Internet (PPI). Nesta sessão, vamos contar um pouco como nasceu o nosso projeto, as nossas motivações e um pouco da trajetória até a finalização do nosso trabalho, fruto de vários meses de esforço e dedicação.
+Somos **Eli Ramalho de Araújo** e **Letícia Beatriz Freire de Sousa**, alunas do curso Técnico Integrado em Informática do IFRN *Câmpus* Ceará-Mirim, e este é o nosso Projeto Integrador (PI) e projeto final da disciplina de Programação para Internet (PPI). Nesta sessão, vamos contar um pouco como nasceu o nosso projeto, as nossas motivações e um pouco da trajetória até a finalização do nosso trabalho, fruto de vários meses de esforço e dedicação.
 
 ## Equipe
 
