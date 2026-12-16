@@ -4,15 +4,15 @@ Somos **Eli Ramalho de Araújo** e **Letícia Beatriz Freire de Sousa**, alunas 
 
 <div class="equipe">
   <figure class="equipe-membro">
-    <img src="/static/img/eli.jpg" alt="Foto de Eli Ramalho de Araújo" loading="lazy">
+    <img src="\static\img\eli.jpg" alt="Foto de Eli Ramalho de Araújo" loading="lazy">
     <figcaption><strong>Eli Ramalho de Araújo</strong><span>Aluna</span></figcaption>
   </figure>
   <figure class="equipe-membro">
-    <img src="/static/img/leticia.jpg" alt="Foto de Letícia Beatriz Freire de Sousa" loading="lazy">
+    <img src="\static\img\leticia.jpg" alt="Foto de Letícia Beatriz Freire de Sousa" loading="lazy">
     <figcaption><strong>Letícia Beatriz Freire de Sousa</strong><span>Aluna</span></figcaption>
   </figure>
   <figure class="equipe-membro">
-    <img src="/static/img/luiz.jpg" alt="Foto de Luiz Paulo de Souza Medeiros" loading="lazy">
+    <img src="\static\img/\luiz.jpg" alt="Foto de Luiz Paulo de Souza Medeiros" loading="lazy">
     <figcaption><strong>Luiz Paulo de Souza Medeiros</strong><span>Orientador</span></figcaption>
   </figure>
 </div>
